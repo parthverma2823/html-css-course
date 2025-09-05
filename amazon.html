@@ -1,6 +1,6 @@
 <style>
   .cart-button{
-    background-color: rgb(255, 216, 20);
+    background-color: rgba(255, 216, 20,0.8);
     height: 36px;
     width: 140px;
     border-style: none;
@@ -9,8 +9,16 @@
     cursor: pointer;
   }
 
+  .cart-button:hover{
+    background-color:rgba(255, 216, 20,1);
+  }
+
+  .cart-button:active{
+    background-color: rgba(255, 216, 20,0.4);
+  }
+
   .buy-button{
-    background-color : rgb(255,164,28);
+    background-color : rgba(255,164,28,0.7);
     height: 36px;
     width: 140px;
     border-style: none;
@@ -20,9 +28,21 @@
     cursor: pointer;
   }
 
+  .buy-button:hover{
+    background-color: rgba(255,164,28,1);
+  }
+
+  .buy-button:active{
+    background-color:rgba(255,164,28,0.4) ;
+  }
+
   .amazon-link{
     color: rgb(0,133,133);
     font-size: 17;
+  }
+
+  .amazon-link:hover{
+    color: rgba(100, 8, 8, 0.753)
   }
 
   .title{
