@@ -4,11 +4,7 @@ class Table5 implements Runnable {
     public void run() {
         for(int i = 1; i <= 10; i++) {
             System.out.println("5 x " + i + " = " + (5 * i));
-            try {
-                Thread.sleep(500);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
-            }
+            
         }
     }
 }
@@ -19,11 +15,7 @@ class Table10 implements Runnable {
     public void run() {
         for(int i = 1; i <= 10; i++) {
             System.out.println("10 x " + i + " = " + (10 * i));
-            try {
-                Thread.sleep(500);
-            } catch (InterruptedException e) {
-                e.printStackTrace();
-            }
+           
         }
     }
 }
